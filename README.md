@@ -1,4 +1,6 @@
-# mori-screenshot
+# Mori Screenshot
+
+Mori OS has no standalone screenshot application yet. This repository is the reserved destination for one; screen capture today lives inside [Mori Compositor](https://github.com/Morii-OS/mori-compositor).
 
 **Status: intentionally empty. No code has been migrated into this repository.**
 
